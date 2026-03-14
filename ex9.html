@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercício 9</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        width: 500px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      h2 {
+        margin-top: 20px;
+      }
+
+      button {
+        background: #3a7bd5;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+
+      button:hover {
+        background: #2a5fb8;
+      }
+
+      #respostaJS {
+        margin-top: 15px;
+        font-weight: bold;
+        color: #333;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Tecnologias Client-Side</h1>
+
+      <h2>a) Quais linguagens compõem o front-end moderno?</h2>
+
+      <p>
+        As principais linguagens do desenvolvimento front-end são:
+        <b>HTML5</b> (estrutura da página), <b>CSS3</b> (estilo e aparência)
+        <b>JavaScript</b> (interatividade e lógica no navegador)
+      </p>
+
+      <h2>b) Exemplo integrando HTML, CSS e JavaScript</h2>
+
+      <p>Clique no botão para ver o JavaScript funcionando:</p>
+
+      <button onclick="mostrarMensagem()">Testar JavaScript</button>
+
+      <p id="respostaJS"></p>
+    </div>
+
+    <script>
+      function mostrarMensagem() {
+        document.getElementById("respostaJS").innerText =
+          "JavaScript executado! HTML cuida da estrutura, CSS estiliza e JS cria interatividade.";
+      }
+    </script>
+  </body>
+</html>

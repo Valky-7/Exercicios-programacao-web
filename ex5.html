@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 5</title>
+</head>
+
+
+<body>
+    <form id="formulario">
+        <label>Nota 1:</label>
+        <input type="text" id="n1"><br><br>
+        <label>Nota 2:</label>
+        <input type="text" id="n2"><br><br>
+        <label>Nota 3:</label>
+        <input type="text" id="n3"><br><br>
+        <label>Nota 4:</label>
+        <input type="text" id="n4"><br><br>
+        <button type="button">Somar nota</button>
+    </form>
+    <p id="resultado"></p>
+
+
+    <script>
+        const formulario = document.getElementById("formulario");
+        formulario.addEventListener("click", () => {
+            const nota1 = parseFloat(document.getElementById("n1").value);
+            const nota2 = parseFloat(document.getElementById("n2").value);
+            const nota3 = parseFloat(document.getElementById("n3").value);
+            const nota4 = parseFloat(document.getElementById("n4").value);
+            const resultado = nota1 + nota2 + nota3 + nota4;
+            document.getElementById("resultado").innerHTML = resultado;
+        });
+    </script>
+</body>
+
+
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Exercício 8</title>
+    <style>
+      td {
+        width: 50px;
+        height: 50px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <table border="1" id="tabuleiro"></table>
+
+    <script>
+      let tabela = document.getElementById("tabuleiro");
+
+      for (let i = 0; i < 8; i++) {
+        let linha = "<tr>";
+
+        for (let j = 0; j < 8; j++) {
+          if ((i + j) % 2 == 0) {
+            linha += "<td style='background:white'></td>";
+          } else {
+            linha += "<td style='background:black'></td>";
+          }
+        }
+
+        linha += "</tr>";
+
+        tabela.innerHTML += linha;
+      }
+    </script>
+  </body>
+</html>
